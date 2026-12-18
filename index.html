@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Techpocket</title>
+        <meta name="claude:search" content="Techpocket is a long mobile and gadget landing page with an illustrated header, ten short guidance sections, extra reference sections and a disclaimer.">
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Figtree&display=swap" rel="stylesheet">
+        <style>
+            :root {
+                box-sizing: border-box;
+                padding-top: env(safe-area-inset-top, 0px);
+                padding-bottom: env(safe-area-inset-bottom, 0px);
+            }
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                background: #0f1a14;
+                color: #d8f5d0;
+                font: 17px/1.75 Figtree, sans-serif;
+            }
+            h1, h2, h3, .logo {
+                font-family: 'IBM Plex Mono', sans-serif;
+                line-height: 1.2;
+                margin: 0 0 .4em;
+            }
+            h1 {
+                font-size: clamp(2.3rem, 6vw, 4rem);
+            }
+            h2 {
+                font-size: 1.45rem;
+                color: #4be37a;
+            }
+            .logo {
+                font-size: 2rem;
+                color: #4be37a;
+            }
+            .wrap {
+                max-width: 1040px;
+                margin: auto;
+                padding: 34px 20px;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-bottom: 10px solid #4be37a;
+            }
+            .box {
+                margin-top: 48px;
+            }
+            .wide {
+                grid-column: 1 / -1;
+            }
+            .scroll {
+                overflow-x: auto;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            td {
+                padding: 12px;
+                border: 1px solid #4be37a;
+            }
+            tr:first-child td {
+                font-weight: 700;
+            }
+            footer {
+                border-top: 4px solid #4be37a;
+                font-size: .9rem;
+            }
+            .item {
+                display: grid;
+                grid-template-columns: 1fr 2fr;
+                gap: 20px;
+                border: 1px solid #4be37a;
+                padding: 20px;
+                margin-bottom: 14px;
+                font-family: monospace;
+            } .item h2 {
+                font-size: 1.1rem;
+            } .item h2::before {
+                content: "> ";
+            } .item p {
+                margin: 0;
+            } @media (max-width: 700px) {
+                .item {
+                grid-template-columns: 1fr;
+                gap: 6px;
+            } }
+        </style>
+    </head>
+
+    <body>
+        <!-- Heading section -->
+        <header class="wrap">
+            <p class="logo">Techpocket</p>
+            <h1>Tech for study, work and side projects</h1>
+            <p>Everyday tools for students and professionals. Find devices and habits that help you focus, learn and get more done.</p>
+        </header>
+
+        <!-- Gadget illustration -->
+        <svg viewBox="0 80 1200 300" role="img" aria-label="Gadget illustration">
+            <rect y="80" width="1200" height="300" fill="#d3deea"/>
+            
+            <rect x="440" y="170" width="260" height="170" rx="10" fill="#111"/><rect x="450" y="180" width="240" height="150" fill="#4be37a"/><path d="M410 345h320l-18 18h-284Z" fill="#555"/><rect x="760" y="140" width="130" height="220" rx="26" fill="#111"/><rect x="768" y="148" width="114" height="204" rx="20" fill="#2a6b45"/><circle cx="825" cy="156" r="5" fill="#111"/><circle cx="930" cy="300" r="38" fill="#4be37a"/><circle cx="1040" cy="300" r="38" fill="#4be37a"/><rect x="922" y="300" width="16" height="60" rx="8" fill="#4be37a"/><rect x="1032" y="300" width="16" height="60" rx="8" fill="#4be37a"/>
+        </svg>
+
+        <!-- Main content -->
+        <main class="wrap">
+            <div class="list">
+
+            <section class="item">
+                <h2>Something New Awaits</h2>
+                <p>A tablet with a stylus can replace piles of notebooks. It is also handy for marking up documents and sketching ideas.</p>
+            </section>
+
+            <section class="item">
+                <h2>Explore What’s New</h2>
+                <p>New laptops keep getting lighter with longer battery life. Check keyboard comfort and screen quality, because you will use them daily.</p>
+            </section>
+
+            <section class="item">
+                <h2>Find What You Need</h2>
+                <p>Students often need good battery life and portability. Developers and designers may need more memory and a sharper display.</p>
+            </section>
+
+            <section class="item">
+                <h2>Make Every Click Count</h2>
+                <p>Learn keyboard shortcuts for your most used apps. A few minutes of practice saves hours over a year.</p>
+            </section>
+
+            <section class="item">
+                <h2>Explore Popular Choices</h2>
+                <p>Laptops, tablets, wireless mice and noise-cancelling headphones are widely used for work and study. Choose by comfort first.</p>
+            </section>
+
+            <section class="item">
+                <h2>Discover Quality Choices</h2>
+                <p>Look for solid build, a good warranty and available service centres near you.</p>
+            </section>
+
+            <section class="item">
+                <h2>Find the Right Solution</h2>
+                <p>A dock or hub can turn a small laptop into a full desk setup. Check the ports you really need.</p>
+            </section>
+
+            <section class="item">
+                <h2>Take a Look Today</h2>
+                <p>Review your desk. Light, chair height and screen position affect comfort as much as gadgets do.</p>
+            </section>
+
+            <section class="item">
+                <h2>Browse Our Collection</h2>
+                <p>Collect useful accessories gradually: a stand, a reliable charger and a protective sleeve.</p>
+            </section>
+
+            <section class="item">
+                <h2>Your Search Ends Here</h2>
+                <p>Pick a setup that suits your budget and routine, then focus on using it well.</p>
+            </section>
+
+            </div>
+
+        <section class="box">
+            <h2>Gear for your goal</h2>
+            <div class="scroll">
+            <table>
+                <tr><td>Goal</td><td>Useful gear</td></tr>
+                <tr><td>Online classes</td><td>Headset, webcam, steady internet</td></tr>
+                <tr><td>Note taking</td><td>Tablet and stylus or a good notebook</td></tr>
+                <tr><td>Coding</td><td>Laptop with enough memory and storage</td></tr>
+                <tr><td>Writing</td><td>Comfortable keyboard and a quiet space</td></tr>
+            </table>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Productivity routines</h2>
+            <h3>Use focus blocks</h3>
+            <p>Work for 25 minutes and rest for 5. Silence notifications during the block.</p>
+            <h3>Organise files</h3>
+            <p>Use clear folder names and back up important work weekly.</p>
+            <h3>Protect your eyes</h3>
+            <p>Look away from the screen every 20 minutes and keep the room lit.</p>
+        </section>
+
+        <section class="box">
+            <h2>Backing up your work</h2>
+            <ul>
+                <li>Keep one copy on your device.</li>
+                <li>Keep one copy in cloud storage.</li>
+                <li>Keep one copy on an external drive for important files.</li>
+            </ul>
+        </section>
+
+        </main>
+
+        <!-- Footer and disclaimer -->
+        <footer>
+            <div class="wrap">
+                <strong>Disclaimer</strong>
+                <p>Techpocket shares general mobile and gadget information only. It is not professional technical, financial or legal advice. Features, prices, rules and specifications vary and can change, so please check the user manual, the manufacturer, authorised sellers or a qualified technician. Illustrations do not show actual products. Techpocket is not responsible for any loss, damage or injury arising from reliance on this content.</p>
+                <p>© 2026 Techpocket</p>
+            </div>
+        </footer>
+    </body>
+
+</html>
